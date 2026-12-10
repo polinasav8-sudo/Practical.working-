@@ -1,0 +1,168 @@
+
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфоліо</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background-color: #f4ece6;
+      color: #3e2723;
+      padding: 30px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .wrapper {
+      width: 100%;
+      max-width: 900px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    header {
+      background-color: #6d4c41;
+      color: #fdfbf9;
+      border: 1px solid #4e342e;
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    main {
+      background-color: #fbf7f4;
+      border: 1px solid #bcaaa4;
+      border-radius: 16px;
+      min-height: 360px;
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .credo {
+      text-align: center;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #5d4037;
+    }
+
+    .credo span {
+      font-weight: 400;
+      color: #3e2723;
+    }
+
+    .content-row {
+      display: flex;
+      gap: 24px;
+      flex: 1;
+    }
+
+    .photo-box {
+      width: 240px;
+      min-height: 240px;
+      flex-shrink: 0;
+      background-color: #efe5de;
+      border: 1px solid #a1887f;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .info-box {
+      flex: 1;
+      min-height: 240px;
+      background-color: #f3eae3;
+      border: 1px solid #a1887f;
+      border-radius: 16px;
+      padding: 24px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .info-box ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      font-size: 1.1rem;
+      color: #3e2723;
+    }
+
+    footer {
+      background-color: #d7ccc8;
+      border: 1px solid #8d6e63;
+      border-radius: 16px;
+      min-height: 48px;
+      padding: 12px 24px;
+      text-align: center;
+      font-weight: 600;
+      color: #3e2723;
+    }
+
+    @media (max-width: 650px) {
+      .content-row {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .photo-box,
+      .info-box {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrapper">
+    <header>
+      Портфоліо
+    </header>
+
+    <main>
+      <div class="credo">
+        Моє життєве кредо: <span>«Усе, що не робиться — на краще»</span>
+      </div>
+
+      <div class="content-row">
+        <div class="photo-box">
+          <img src="photo.jpg" alt="Савінова Поліна">
+        </div>
+
+        <div class="info-box">
+          <ul>
+            <li>Ім’я та прізвище: Савінова Поліна Євгеніївна</li>
+            <li>Дата народження: 11.10.10</li>
+            <li>Інтереси: дизайн, естетика, мода, кіно та серіали, музика, подорожі, вивчення іноземних мов, творчість, створення власних проєктів, саморозвиток, сучасні тенденції та нові можливості</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      2026 &copy; Савінова Поліна
+    </footer>
+  </div>
+
+</body>
+</html>
